@@ -3,7 +3,7 @@ import java.util.ArrayList;
 public class Management {
 	static ArrayList<String> students = new ArrayList();
 	public static void main(String[] args) {
-		System.out.println("Student Details");
+		System.out.println("Welcome to Student Details");
 		System.out.println("..........................");
 		addStudent("Aadesh");
 		addStudent("Gopal");
