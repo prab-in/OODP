@@ -9,7 +9,7 @@ public class Management {
 		addStudent("Gopal");
 		addStudent("Nihit");
 		
-		displayInfo();
+//		displayInfo();
 	}
 	public static void addStudent(String name) {
 		students.add(name);
