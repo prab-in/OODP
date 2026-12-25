@@ -16,9 +16,10 @@ public class Management {
 		System.out.println(name+" added successfully");
 	}
 	public static void displayInfo() {
-		System.out.println("Student Lists:");
+		System.out.println("Student---------Lists:");
 		for(String student:students) {
 			System.out.println(student);
 		}
+		
 	}
 }
