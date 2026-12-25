@@ -1,0 +1,10 @@
+#Compiled Files
+bin/
+*.class
+
+#Temp Files
+.metadata/
+
+#OS File
+.DS_Store
+Thumps.db
