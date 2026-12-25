@@ -9,16 +9,17 @@ public class Management {
 		addStudent("Gopal");
 		addStudent("Nihit");
 		
-		displayInfo();
+//		displayInfo();
 	}
 	public static void addStudent(String name) {
 		students.add(name);
 		System.out.println(name+" added successfully");
 	}
 	public static void displayInfo() {
-		System.out.println("Student Lists:");
+		System.out.println("Student---------Lists:");
 		for(String student:students) {
 			System.out.println(student);
 		}
+		
 	}
 }
